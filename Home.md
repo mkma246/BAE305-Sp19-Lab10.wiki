@@ -1,4 +1,4 @@
-## Lab 10 -
+## Lab 10 - 
 ***
 ### By Julia Parker, Nicholas Henry, and Mollye Malone
 ***
