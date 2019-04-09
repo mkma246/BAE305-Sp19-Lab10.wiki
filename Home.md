@@ -3,7 +3,7 @@
 ### By Julia Parker, Nicholas Henry, and Mollye Malone
 ***
 ## Summary
-The goal of this lab was to learn how to design an app that could be used on an Android device. This process was done by using the MIT App Inventor which is a very simplified program that guides you through programming with the help of easy to use "puzzle pieces." We decided to create a Magic Eight Ball simulation where you are prompted to ask a the app a question and then press the ball to output an answer for your question. Albeit, not very helpful answers. 
+The goal of this lab was to learn how to design an app that could be used on an Android device. This process was done by using the MIT App Inventor which is a very simplified program that guides you through programming with the help of easy to use "puzzle pieces." We decided to create a Magic Eight Ball simulation where you are prompted to ask  the app a yes or no question and then press the ball to output a cheeky unhelpful answer for your question.
 
 ## Materials
 The materials used for this lab were the MIT App Inventor software as well as an Android emulator for a PC.
