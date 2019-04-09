@@ -1,4 +1,4 @@
-## Lab 10 - 
+## Lab 10 - Magic Eight Ball App
 ***
 ### By Julia Parker, Nicholas Henry, and Mollye Malone
 ***
@@ -19,13 +19,13 @@ The 'Design' page will look like the image provided below:
 6. Using the left-hand column, drag and drop code commands that determine what the app will do when we interact with it. 
 7. From the 'My Blocks Palette,' we are able to manipulate each aspect of our design. 
 8. The process is very intuitive, and allows for the user to snap pieces together to create the code for our app. We are able to hover over the blocks for them to tell us what they will do to our app.
-The 'Blocks' page will look like the image provided below:
+The 'Blocks' page will look like the image provided below:![pic2](https://user-images.githubusercontent.com/46428435/55819037-f65f2b00-5ac5-11e9-862a-8fb79237643a.PNG)
  
-
-
 ## Test Procedures
-We tested out our program at 2 separate steps in its development. These steps included tapping the button to hear a sound and then tapping the button, getting a prediction + hearing a sound. 
+At the top of the MIT APP Inventor page, we click 'connect' and then select 'emulator' from the pull down menu in order to begin the testing process. It is important to make sure that in the background you have the installed app inventor program running in the background. The ensures that the emulator can pick up the connection that the website gives off once you've clicked 'emulator'. One this has been set up, we tested our program at 2 separate steps in its development. These steps included tapping the button to hear a sound and then tapping the button, getting a prediction + hearing a sound. 
 
 ## Test Results
+Our app proved to operate successfully when we completed design and coding steps.
 
-## Discussion Questions
+## Discussion
+The purpose of this lab was to create an app that can be used on an Android device. For our group, we created an app that could be used by anyone with a fun sense of humor and an indecisive nature. It's usage is lighthearted and simple in function for anyone to use. It was created via the MIT App Inventor and used with an Android emulator via PC.
